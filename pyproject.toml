@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "eval-django"
+version = "0.1.0"
+description = "Django REST API with JWT authentication and evaluation management"
+authors = ["Ata Safapour <safapour.ata@gmail.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.12"
+django = "^5.2.8"
+djangorestframework = "^3.16.1"
+djangorestframework-simplejwt = "^5.5.1"
+psycopg2-binary = "^2.9.11"
+django-cors-headers = "^4.9.0"
+drf-spectacular = "^0.29.0"
+python-decouple = "^3.8"
+django-filter = "^25.2"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
